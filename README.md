@@ -1,0 +1,1 @@
+Preview script                                                   <img width="636" height="468" alt="Capture d&#39;écran 2025-11-12 005018" src="https://github.com/user-attachments/assets/52b17851-3d74-47e7-8733-8387daa570a7" />
